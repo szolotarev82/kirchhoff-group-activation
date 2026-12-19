@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/github/1503134975.svg)](https://doi.org/10.5281/zenodo.25419766)
 # All-Kirchhoff Transformers: Scale-Invariant Group Conductance Activations Without Softmax or GELU
 
 Official reference implementation and reproducible benchmark suite for **Group Kirchhoff–Beckmann Activation (`GKA`)** and the **All-Kirchhoff Transformer** architecture.
